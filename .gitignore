@@ -1,0 +1,16 @@
+# Variables d'environnement
+.env
+
+# Environnement virtuel Python
+.venv/
+
+# Données brutes et documents
+data/raw/
+data/docs/
+
+# Bases de données locales (DuckDB et ChromaDB)
+*.duckdb
+chroma/
+
+# Notebook
+explore.ipynb
